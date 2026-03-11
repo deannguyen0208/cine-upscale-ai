@@ -1,0 +1,21 @@
+# CineUpscale AI - Dependencies
+# Python 3.10+
+
+# GUI
+PySide6>=6.6.0
+
+# Deep learning & Real-ESRGAN (install CUDA version of PyTorch separately if using GPU)
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Real-ESRGAN (from official repo)
+# If install fails, use: pip install git+https://github.com/xinntao/Real-ESRGAN.git
+basicsr>=1.4.2
+facexlib>=0.3.0
+realesrgan>=0.3.0
+
+# Optional: for cleaner FFmpeg subprocess (we use subprocess + shutil by default)
+# no extra deps required if ffmpeg is in PATH
